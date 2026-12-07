@@ -6,6 +6,9 @@
 // copies this repository's dashboard/ and screenshots/ to /output, and writes
 // /output/dossier.json with the vendored make.fun library.
 //
+// The run is deterministic: the same snapshot always writes byte-identical
+// output, so the dossier can be rebuilt from /output and compared byte for byte.
+//
 // The dashboard is a static page, no framework and no network:
 // dashboard/index.html, dashboard/app.css and dashboard/app.js read the
 // data.js this program writes. Outside the grader's container,
